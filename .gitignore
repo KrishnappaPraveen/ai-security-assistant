@@ -1,0 +1,22 @@
+# Secrets: never commit these
+.env
+*.pem
+*.key
+credentials
+.aws/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Reports from real accounts (may contain account IDs and resource names).
+# The committed sample report lives in examples/ instead.
+reports/
+
+# Editors and OS
+.vscode/
+.DS_Store
+Thumbs.db
